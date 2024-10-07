@@ -62,16 +62,16 @@ First, we'll create the markup:
            margin="0,16,0,0"
            padding="32,24">
         <scrollableview>
-			<grid layout="stretch content"
+            <grid layout="stretch content"
                   item-layout="length: 64"
                   item-spacing="16,16"
                   horizontal-item-alignment="middle">
-				<image layout="stretch content"
+                <image layout="stretch content"
                        *repeat={Items}
                        sprite={this}
                        focusable="true" />
-			</grid>
-		</scrollableview>
+            </grid>
+        </scrollableview>
     </frame>
 </lane>
 ```
